@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Test suite using Node.js built-in test runner (`npm test`), with tests for plugin, platform, controller, and accessory adaptors
+- Updated engine requirements: Node.js ^18.0.0 || ^20.0.0 || ^22.0.0, Homebridge ^1.6.0 || ^2.0.0
+
+### Fixed
+
+- TypeScript: only pass `Error` instances to `updateAccessories` in platform when handling caught errors (avoids type mismatch for non-Error throws)
+- TypeScript: add `TemperatureAccessoryContext` type assertion for `accessory.context` in temperature accessory
+
 ## V2.2.1 - 2020-11-9
 
 ### Fixed

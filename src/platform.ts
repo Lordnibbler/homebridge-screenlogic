@@ -311,7 +311,7 @@ export class ScreenLogicPlatform implements DynamicPlatformPlugin {
       this.updateAccessories(poolStatus, undefined)
       return null
     } catch (err) {
-      this.updateAccessories(undefined, err)
+      this.updateAccessories(undefined, err instanceof Error ? err : undefined)
       throw err
     }
   }

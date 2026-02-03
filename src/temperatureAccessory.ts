@@ -66,7 +66,7 @@ export class TemperatureAccessory {
   }
 
   private get context(): TemperatureAccessoryContext {
-    return this.accessory.context
+    return this.accessory.context as TemperatureAccessoryContext
   }
 
   public updateCurrentTemperature(temperature: number) {
